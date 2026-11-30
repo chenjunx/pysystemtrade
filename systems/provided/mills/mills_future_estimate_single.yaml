@@ -1,6 +1,6 @@
 #YAML
 percentage_vol_target: 30
-notional_trading_capital: 700000
+notional_trading_capital: 1000000
 base_currency: "CNH"
 capital_multiplier:
    func: syscore.capital.full_compounding
@@ -3703,6 +3703,8 @@ instruments: [
  'p',
  'sp',
  'ss',
+ 'sn',
+ 'jm',
 'lu',
 #  'ni',
 #  'p',
@@ -3736,6 +3738,8 @@ instrument_weights:
    'al': 0.153504569416112194
    'sp': 0.10299250069922129
    'ss': 0.06998283225855777
+   'sn': 0.18
+   'jm': 0.1
 forecast_mapping:
   ss:
     a_param: 1.605120638172932
